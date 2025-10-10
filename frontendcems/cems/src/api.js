@@ -1,0 +1,8 @@
+import axios from "axios";
+
+const api = axios.create({
+  baseURL: "http://localhost:2030/cems-springboot/api/events", 
+});
+
+export default api;
+
